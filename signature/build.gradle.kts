@@ -61,3 +61,7 @@ publishing {
         }
     }
 }
+
+dependencies {
+    implementation(project(":logging"))
+}
